@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kurtis Massey's GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 2, Total Commits  (last year) : 12784, Total PRs: 1920, Total Issues: 1066, Contributed to (last year): 38</desc>
+        <desc id="descId">Total Stars Earned: 2, Total Commits  (last year) : 12967, Total PRs: 1941, Total Issues: 1080, Contributed to (last year): 38</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 95.51362280162424;
+        stroke-dashoffset: 94.51629180043987;
       }
     }
   
@@ -163,7 +163,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >12.8k</text>
+      >13k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
