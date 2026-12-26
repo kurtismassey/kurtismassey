@@ -19,15 +19,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 10 January 2025 - To: 24 December 2026
+From: 10 January 2025 - To: 25 December 2026
 
-Total Time: 2,715 hrs 53 mins
+Total Time: 2,739 hrs 31 mins
 
-Python         1,316 hrs             ███████████▒░░░░░░░░░░░░░   45.66 %
-TypeScript     684 hrs 35 mins       ██████░░░░░░░░░░░░░░░░░░░   23.75 %
-Markdown       167 hrs 30 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.81 %
-Other          166 hrs 31 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.78 %
-YAML           132 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 %
+Python         1,322 hrs 5 mins      ███████████▒░░░░░░░░░░░░░   45.49 %
+TypeScript     685 hrs 27 mins       ██████░░░░░░░░░░░░░░░░░░░   23.58 %
+Markdown       177 hrs 27 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.11 %
+Other          166 hrs 53 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.74 %
+YAML           132 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 %
 ```
 
 <!--END_SECTION:waka-->
